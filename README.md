@@ -7,6 +7,7 @@ Part of the **Forge** family:
 - [`opencode-forge-lessons`](https://github.com/ImbaNagibator/opencode-forge-lessons) — project lessons learned from corrections
 - [`opencode-forge-contract`](https://github.com/ImbaNagibator/opencode-forge-contract) — spec-locked acceptance criteria (this repo)
 - [`opencode-forge-pilot`](https://github.com/ImbaNagibator/opencode-forge-pilot) — live session supervision panel
+- [`opencode-forge-graph`](https://github.com/ImbaNagibator/opencode-forge-graph) — local TS/JS code graph; when a contract is active it requires `forge_graph` impact before checking criteria
 
 Each package is independent; install only what you need. `opencode-forge-pilot` reads the state created by this package to show contract progress in its panel.
 
