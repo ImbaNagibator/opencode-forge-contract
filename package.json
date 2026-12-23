@@ -1,0 +1,43 @@
+{
+  "name": "opencode-forge-contract",
+  "version": "0.1.0",
+  "description": "Forge Contract for OpenCode: lock a short spec and acceptance criteria, require evidence to check them off, and keep the agent honest about when the task is done.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "agent",
+    "contract",
+    "spec-driven"
+  ],
+  "exports": {
+    ".": "./src/index.ts",
+    "./tui": "./src/tui.tsx"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.ts"
+  },
+  "dependencies": {
+    "@opencode/plugin": "2.6.4"
+  },
+  "peerDependencies": {
+    "@opentui/core": ">=0.8.0",
+    "@opentui/solid": ">=0.8.0",
+    "solid-js": ">=1.9.0"
+  },
+  "devDependencies": {
+    "@opencode/theme": "2.6.4",
+    "@opentui/core": "0.9.19",
+    "@opentui/solid": "0.9.19",
+    "@types/node": "^22.0.0",
+    "solid-js": "^1.9.21",
+    "typescript": "^5.9.3"
+  }
+}
