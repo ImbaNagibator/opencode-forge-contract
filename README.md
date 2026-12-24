@@ -10,6 +10,7 @@ Part of the **Forge** family:
 - [`opencode-forge-graph`](https://github.com/ImbaNagibator/opencode-forge-graph) — local TS/JS code graph; when a contract is active it requires `forge_graph` impact before checking criteria
 - [`opencode-forge-verify`](https://github.com/ImbaNagibator/opencode-forge-verify) — runs checks and writes evidence onto criteria only when the command exits 0
 - [`opencode-forge-method`](https://github.com/ImbaNagibator/opencode-forge-method) — skill pack (plan, TDD, debug, review, finish, handoff, UI accessibility) wired into the Forge plugins
+- [`opencode-forge-crew`](https://github.com/ImbaNagibator/opencode-forge-crew) — role subagents, `/crew-*` commands, enforced destructive-command guard and edit freeze
 
 Each package is independent; install only what you need. `opencode-forge-pilot` reads the state created by this package to show contract progress in its panel.
 
